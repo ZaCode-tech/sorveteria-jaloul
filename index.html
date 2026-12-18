@@ -173,9 +173,9 @@ h2.title em{font-style:italic;color:var(--pistache)}
 .hscroll-track{display:flex;gap:26px;padding:44px 4vw 30px;width:max-content;will-change:transform}
 .hpanel{position:relative;width:min(72vw,430px);height:min(56svh,520px);border-radius:34px;overflow:hidden;flex:none;
   display:flex;align-items:flex-end;justify-content:center;box-shadow:0 34px 70px rgba(0,0,0,.35)}
-.hpanel img{position:absolute;inset:0;margin:auto;max-width:84%;max-height:82%;width:auto;height:auto;object-fit:contain;
-  filter:drop-shadow(0 26px 34px rgba(43,33,24,.3));transition:transform .6s var(--ease)}
-.hpanel:hover img{transform:scale(1.05) rotate(-2deg)}
+.hpanel img{position:absolute;inset:0;margin:auto;max-width:88%;max-height:90%;width:auto;height:auto;object-fit:contain;
+  border-radius:24px;box-shadow:0 26px 44px rgba(43,33,24,.38);transition:transform .6s var(--ease)}
+.hpanel:hover img{transform:scale(1.04) rotate(-1deg)}
 .hpanel .hp-label{position:relative;z-index:2;margin-bottom:24px;padding:10px 22px;border-radius:99px;
   background:rgba(255,246,233,.78);backdrop-filter:blur(12px);font-family:'Fraunces',serif;font-style:italic;
   font-weight:600;font-size:1.2rem;border:1px solid rgba(255,255,255,.65)}
@@ -283,7 +283,7 @@ footer{background:var(--tinta);color:var(--creme);padding:80px 0 40px;overflow:h
   <a class="brand" href="#topo">Jaloul<em>.</em></a>
   <div class="links">
     <a href="#sorvetes">Sorvetes</a>
-    <a href="#creperia">Creperia</a>
+    <a href="#creperia">Crepes e mais</a>
     <a href="#cafeteria">Cafeteria</a>
     <a href="#visite">Visite</a>
   </div>
@@ -299,10 +299,10 @@ footer{background:var(--tinta);color:var(--creme);padding:80px 0 40px;overflow:h
 
   <div class="hero-stage" id="heroStage" role="group" aria-label="Produtos em destaque. Arraste para trocar.">
     <div class="hero-float" id="heroFloat" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
-      <img class="hero-product active" src="assets/gelato.webp" alt="Gelato artesanal de pistache e baunilha na casquinha" draggable="false">
-      <img class="hero-product" src="assets/bubble-waffle.webp" alt="Bubble waffle com sorvete de morango" draggable="false">
-      <img class="hero-product" src="assets/crepe.webp" alt="Crepe francês com sorvete e calda de chocolate" draggable="false">
-      <img class="hero-product" src="assets/acai.webp" alt="Tigela de açaí natural com morango, banana e granola" draggable="false">
+      <img class="hero-product active" src="assets/hero-gelato.webp" alt="Gelato artesanal de pistache e baunilha na casquinha" draggable="false">
+      <img class="hero-product" src="assets/hero-bubble-waffle.webp" alt="Bubble waffle com sorvete de morango" draggable="false">
+      <img class="hero-product" src="assets/hero-crepe.webp" alt="Crepe francês com sorvete e calda de chocolate" draggable="false">
+      <img class="hero-product" src="assets/hero-acai.webp" alt="Tigela de açaí natural com morango, banana e granola" draggable="false">
     </div>
   </div>
 
@@ -327,11 +327,11 @@ footer{background:var(--tinta);color:var(--creme);padding:80px 0 40px;overflow:h
   <div class="wrap">
     <p class="eyebrow reveal">Sorvetes artesanais</p>
     <h2 class="title split-lines"><span class="line"><span>A vitrine que</span></span><span class="line"><span>para <em>Nova Iguaçu</em></span></span></h2>
-    <p class="lede reveal">Gelato na casquinha, calda de chocolate escorrendo e sabores para todo mundo: tem opção diet, vegana e zero lactose.</p>
+    <p class="lede reveal">Gelato no copinho, cestinha de waffle com calda e sabores para todo mundo: tem opção diet, vegana e zero lactose.</p>
 
     <div class="vitrine-frame reveal">
-      <img id="vitrineImg" src="assets/vitrine.webp" alt="Vitrine de gelatos coloridos da sorveteria" loading="lazy">
-      <span class="vitrine-tag">Pistache, morango, manga, chocolate, açaí…</span>
+      <img id="vitrineImg" src="assets/vitrine.webp" alt="Cestinha de waffle com sorvete e morangos da Jaloul" loading="lazy">
+      <span class="vitrine-tag">Morango, chocolate, açaí, pistache…</span>
     </div>
 
     <div class="flip-row">
@@ -365,10 +365,10 @@ footer{background:var(--tinta);color:var(--creme);padding:80px 0 40px;overflow:h
       <h2 class="title">Role e <em>escolha</em> o seu</h2>
     </div>
     <div class="hscroll-track" id="hTrack">
-      <article class="hpanel"><img src="assets/gelato.webp" alt="Gelato de pistache e baunilha na casquinha" loading="lazy"><span class="hp-label">Gelato na casquinha</span></article>
-      <article class="hpanel"><img src="assets/bubble-waffle.webp" alt="Bubble waffle de morango" loading="lazy"><span class="hp-label">Bubble waffle</span></article>
-      <article class="hpanel"><img src="assets/crepe.webp" alt="Crepe francês com sorvete e calda" loading="lazy"><span class="hp-label">Crepe francês</span></article>
-      <article class="hpanel"><img src="assets/acai.webp" alt="Açaí natural na tigela" loading="lazy"><span class="hp-label">Açaí natural</span></article>
+      <article class="hpanel"><img src="assets/gelato.webp" alt="Gelato de morango no copinho da Jaloul" loading="lazy"><span class="hp-label">Gelato de morango</span></article>
+      <article class="hpanel"><img src="assets/bubble-waffle.webp" alt="Cestinha de waffle com sorvete e morangos" loading="lazy"><span class="hp-label">Cestinha de waffle</span></article>
+      <article class="hpanel"><img src="assets/crepe.webp" alt="Mini crepes com caldas" loading="lazy"><span class="hp-label">Mini crepes</span></article>
+      <article class="hpanel"><img src="assets/acai.webp" alt="Açaí na tigela com acompanhamentos" loading="lazy"><span class="hp-label">Açaí na tigela</span></article>
     </div>
     <div class="hprogress"><i id="hBar"></i></div>
   </div>
@@ -378,18 +378,19 @@ footer{background:var(--tinta);color:var(--creme);padding:80px 0 40px;overflow:h
 <section class="chapter" id="creperia">
   <div class="wrap split">
     <div>
-      <p class="eyebrow reveal">Creperia</p>
+      <p class="eyebrow reveal">Creperia · Panquecas · Saladas</p>
       <h2 class="title split-lines"><span class="line"><span>Crepe francês,</span></span><span class="line"><span>doce <em>e salgado</em></span></span></h2>
-      <p class="lede reveal">Massa fina dourada na chapa, recheio generoso e o famoso Combo de Crepes Jaloul para dividir — ou não.</p>
+      <p class="lede reveal">Massa fina dourada na chapa, recheio generoso e o famoso Combo de Crepes Jaloul para dividir — ou não. E não para no crepe: tem panqueca e salada para quem quer uma refeição leve.</p>
       <div class="chips reveal">
         <span class="chip">Combo de Crepes Jaloul</span>
+        <span class="chip">Crepes doces</span>
         <span class="chip">Crepes salgados</span>
-        <span class="chip">Crepe com sorvete</span>
-        <span class="chip">Calda de chocolate</span>
+        <span class="chip">Panquecas</span>
+        <span class="chip">Saladas</span>
       </div>
     </div>
     <div class="photo-card tilt reveal">
-      <img src="assets/crepe-salgado.webp" alt="Crepe salgado de frango com queijo derretido" loading="lazy">
+      <img src="assets/crepe-salgado.webp" alt="Prato de mini crepes do rodízio da Jaloul" loading="lazy">
       <div class="shine"></div>
     </div>
   </div>
@@ -399,18 +400,19 @@ footer{background:var(--tinta);color:var(--creme);padding:80px 0 40px;overflow:h
 <section class="chapter" id="cafeteria">
   <div class="wrap split rev">
     <div class="photo-card tilt reveal">
-      <img src="assets/cafe.webp" alt="Café com latte art ao lado de croissant dourado" loading="lazy">
+      <img src="assets/cafe.webp" alt="Fondue com frutas e acompanhamentos da Jaloul" loading="lazy">
       <div class="shine"></div>
     </div>
     <div>
-      <p class="eyebrow reveal">Cafeteria</p>
+      <p class="eyebrow reveal">Cafeteria · Açaí · Fondue</p>
       <h2 class="title split-lines"><span class="line"><span>Café da manhã</span></span><span class="line"><span>sem <em>pressa</em></span></span></h2>
       <p class="lede reveal">A casa abre às 8h e serve café da manhã e sobremesa o dia inteiro, com opções vegetarianas.</p>
       <p class="type-line" aria-live="polite"><span id="typeText"></span><span class="caret"></span></p>
       <div class="chips reveal">
         <span class="chip">Café espresso</span>
         <span class="chip">Combo de café para dois</span>
-        <span class="chip">Cookies de rabanada</span>
+        <span class="chip">Açaí na tigela</span>
+        <span class="chip">Fondue com frutas</span>
       </div>
     </div>
   </div>
@@ -438,7 +440,7 @@ footer{background:var(--tinta);color:var(--creme);padding:80px 0 40px;overflow:h
   <div class="wrap">
     <p class="eyebrow reveal">Delivery</p>
     <h2 class="title split-lines"><span class="line"><span>A Jaloul</span></span><span class="line"><span>na sua <em>casa</em></span></span></h2>
-    <p class="lede reveal">Peça online e receba seu sorvete, crepe ou açaí sem sair do sofá.</p>
+    <p class="lede reveal">Peça online e receba seu sorvete, crepe, panqueca, salada ou açaí sem sair do sofá.</p>
     <a class="btn magnetic reveal" href="https://pedido.anota.ai/loja/sorveteria-jaloul?f=msa" target="_blank" rel="noopener">Pedir online agora</a>
     <p class="delivery-hours reveal">Delivery todos os dias · 11h às 23h</p>
   </div>
@@ -656,7 +658,7 @@ addEventListener('resize',()=>{sizeCanvas();makeParts();});
 })();
 
 /* ---------- marquee (velocity reactive) ---------- */
-const words=['Sorvete artesanal','Crepe francês','Café espresso','Açaí natural','Bubble waffle','Aberto todos os dias'];
+const words=['Sorvete artesanal','Crepe doce e salgado','Panquecas','Saladas','Café espresso','Açaí natural','Fondue','Aberto todos os dias'];
 const track=$('#marqueeTrack');
 const chunk=words.map(w=>'<span>'+w+'</span><b>•</b>').join('');
 track.innerHTML=chunk.repeat(4);
@@ -697,7 +699,7 @@ const cio=new IntersectionObserver(es=>{
 $$('[data-count]').forEach(el=>cio.observe(el));
 
 /* ---------- typewriter ---------- */
-const phrases=['café espresso bem tirado','combo de café para duas pessoas','cookies de rabanada','café da manhã até tarde'];
+const phrases=['café espresso bem tirado','combo de café para duas pessoas','açaí na tigela caprichado','fondue com frutas','café da manhã até tarde'];
 const typeEl=$('#typeText');
 let pi=0,ci=0,deleting=false;
 (function type(){
